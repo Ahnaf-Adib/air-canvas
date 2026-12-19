@@ -37,7 +37,9 @@ Point at a button with your index finger.
 - Colours and Save work as soon as you point at them.
 - Home, Clear and the theme button need you to hold your finger on them for a moment. A ring around your fingertip shows the progress.
 
-### Keyboard
+### Keyboard (only if needed)
+
+The app is meant to be used with your hand. These keys are a backup for when the camera is not working or not switched on.
 
 | Key | Action |
 | --- | --- |
@@ -48,7 +50,7 @@ Point at a button with your index finger.
 | 1 | Open the blank canvas (home screen) |
 | 2 | Open the camera canvas (home screen) |
 | R | Retry the camera after an error |
-| Q or Esc | Quit |
+| Esc | Quit |
 
 ## Requirements
 

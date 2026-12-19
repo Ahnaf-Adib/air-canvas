@@ -11,11 +11,11 @@
 #   Point at a colour or Save to use it straight away.
 #   Point at Home, Clear or the theme button and hold to use it.
 #
-# Keyboard
+# Keyboard (backup for when the camera is not working)
 #   S save    C clear    H home    T light or dark theme
 #   1 or 2    pick a mode on the home screen
 #   R         retry the camera after an error
-#   Q or Esc  quit
+#   Esc       quit
 #
 # Run with: python air_canvas.py
 
@@ -1023,7 +1023,7 @@ class App:
         for row in self._wrap(msg, 15, 620):
             put_text(out, row, W // 2, y, 15, TEXT_2, align="center")
             y += 26
-        put_text(out, "Press R to retry  ·  Q to quit", W // 2, y + 30, 14, TEXT_3, align="center")
+        put_text(out, "Press R to retry  ·  Esc to quit", W // 2, y + 30, 14, TEXT_3, align="center")
         return out
 
     @staticmethod
@@ -1257,7 +1257,7 @@ class App:
 
     # Keyboard controls
     def handle_key(self, key):
-        if key in (27, ord("q"), ord("Q")):
+        if key == 27:
             self.quit = True
         elif key in (ord("s"), ord("S")):
             self.save()
