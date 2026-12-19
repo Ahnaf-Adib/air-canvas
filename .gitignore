@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.part
+
+# Downloaded on first run
+hand_landmarker.task
+
+# Saved drawings
+drawing_*.png
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
